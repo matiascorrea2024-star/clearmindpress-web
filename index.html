@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clear Mind Press — True Large Print Brain Fitness Puzzle Books (Vols. 1–3)</title>
+  <meta name="description" content="True Large Print Logic Grid, Calcudoku, Train-Track, Nonogram & Kakuro puzzle books for adults and seniors. 300 dual-solver verified single-solution puzzles set in Braille Institute Atkinson Hyperlegible font. Instant printable US Letter PDFs." />
+  <meta property="og:title" content="Clear Mind Press — True Large Print Brain Fitness Trilogy (300 Verified Puzzles)" />
+  <meta property="og:description" content="300 dual-solver verified puzzles in Atkinson Hyperlegible large print. Instant 8.5x11 US Letter printable PDFs + free 18-page sample pack." />
+  <meta property="og:image" content="https://matiascorrea2024-star.github.io/clearmindpress-web/assets/gumroad_trilogy_1280x720.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --paper: #ffffff;
+      --ink: #121c24;
+      --muted: #4b5a67;
+      --navy: #0b202c;
+      --emerald: #0b2620;
+      --burgundy: #2c0e16;
+      --gold: #b88b26;
+      --gold-bright: #d4af37;
+      --border: #e5dfd2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 18px; line-height: 1.6; overflow-x: clip; }
+    a { color: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+    header.nav { background: var(--navy); color: #faf8f4; border-bottom: 2px solid var(--gold-bright); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; flex-wrap: wrap; }
+    .brand { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; color: #faf8f4; }
+    .brand span { color: var(--gold-bright); }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 16px; }
+    .nav-links a { text-decoration: none; color: #e2e8ed; }
+    .nav-links a:hover { color: var(--gold-bright); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 17px; transition: transform .15s ease, filter .15s ease; }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+    .btn-gold { background: var(--gold-bright); color: #101920; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-outline { border: 2px solid var(--navy); color: var(--navy); background: transparent; }
+    .btn-outline-light { border: 2px solid rgba(250,248,244,0.45); color: #faf8f4; }
+
+    .hero { background: linear-gradient(160deg, #0b202c 0%, #102a36 55%, #0b2620 100%); color: #faf8f4; padding: 64px 0 72px; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: center; }
+    .eyebrow { display: inline-block; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-bright); border: 1px solid rgba(212,175,55,0.45); padding: 5px 12px; border-radius: 999px; margin-bottom: 18px; }
+    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(38px, 4.8vw, 56px); line-height: 1.08; margin: 0 0 18px; font-weight: 700; }
+    .hero p.lead { font-size: 19px; color: #dce4ea; margin: 0 0 28px; max-width: 560px; }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 24px; }
+    .trust-row { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; color: #c7d4dd; }
+    .hero-art img { width: 100%; border-radius: 12px; border: 1px solid rgba(212,175,55,0.35); box-shadow: 0 22px 50px rgba(0,0,0,0.42); display: block; }
+
+    section { padding: 68px 0; }
+    .sec-head { text-align: center; max-width: 740px; margin: 0 auto 44px; }
+    .sec-head h2 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(32px, 3.6vw, 44px); margin: 0 0 12px; color: var(--navy); line-height: 1.15; }
+    .sec-head p { color: var(--muted); margin: 0; font-size: 18px; }
+
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .pillar { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 26px; }
+    .pillar h3 { margin: 0 0 8px; font-size: 20px; color: var(--navy); }
+    .pillar p { margin: 0; color: var(--muted); font-size: 16.5px; }
+
+    .books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .book-card { background: var(--paper); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(11,32,44,0.06); }
+    .book-top { padding: 26px 26px 20px; display: flex; justify-content: center; }
+    .book-top.v1 { background: var(--navy); }
+    .book-top.v2 { background: var(--emerald); }
+    .book-top.v3 { background: var(--burgundy); }
+    .book-top img { width: 205px; height: auto; border-radius: 6px; box-shadow: 0 14px 30px rgba(0,0,0,0.45); }
+    .book-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+    .vol-tag { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+    .book-body h3 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; line-height: 1.18; margin: 0 0 10px; color: var(--navy); }
+    .book-meta { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
+    .book-list { margin: 0 0 22px; padding-left: 20px; font-size: 16px; color: var(--ink); flex: 1; }
+    .book-list li { margin-bottom: 6px; }
+    .price-row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .price { font-size: 26px; font-weight: 700; color: var(--navy); }
+    .price-note { font-size: 14px; color: var(--muted); }
+
+    .samples-bg { background: #f2ede2; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .samples-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .sample-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .sample-card img { width: 100%; border-radius: 6px; border: 1px solid #e4e4e4; display: block; margin-bottom: 10px; }
+    .sample-card span { font-size: 15px; color: var(--muted); display: block; text-align: center; font-weight: 700; }
+
+    .bundle-box { background: linear-gradient(135deg, #0b202c, #172f29); color: #faf8f4; border-radius: 16px; padding: 44px; border: 2px solid var(--gold-bright); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .bundle-box h2 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 38px; margin: 0 0 12px; line-height: 1.12; }
+    .bundle-box p { color: #dce4ea; margin: 0 0 22px; }
+    .bundle-cta { text-align: center; background: rgba(255,255,255,0.06); padding: 28px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.35); }
+    .bundle-price { font-size: 44px; font-weight: 700; color: var(--gold-bright); line-height: 1; margin-bottom: 6px; }
+    .bundle-strike { font-size: 16px; color: #b7c4ce; margin-bottom: 18px; }
+
+    footer { background: var(--navy); color: #c7d4dd; padding: 36px 0; font-size: 15px; }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .pillars, .books, .samples-grid, .bundle-box { grid-template-columns: 1fr; }
+      .bundle-box { padding: 28px; }
+    }
+  </style>
+  <link rel="canonical" href="https://matiascorrea2024-star.github.io/clearmindpress-web/" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">CLEAR MIND <span>PRESS</span></a>
+      <nav class="nav-links">
+        <a href="#trilogy">The 3 Volumes</a>
+        <a href="#samples">Inside Pages</a>
+        <a href="ClearMindPress_Free_Sample_Pack.pdf" target="_blank" rel="noopener">Free 18-Page Sampler</a>
+        <a class="btn btn-gold" href="https://matiascorrea6.gumroad.com/l/xrwxzj" target="_blank" rel="noopener">Get Trilogy — $14.99</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">True Large Print Brain Fitness Series · Vols. 1–3</span>
+        <h1>300 Verified Large-Print Puzzles Built for Effortless Reading.</h1>
+        <p class="lead">Set in Braille Institute <strong>Atkinson Hyperlegible</strong> typography on full 8.5 × 11 inch US Letter pages. Every single puzzle is proven by two independent mathematical solvers to have <strong>one exact unique solution</strong>—zero misprints, zero eye strain.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="https://matiascorrea6.gumroad.com/l/xrwxzj" target="_blank" rel="noopener">Download All 3 Books — $14.99 (Save 28%)</a>
+          <a class="btn btn-outline-light" href="ClearMindPress_Free_Sample_Pack.pdf" target="_blank" rel="noopener">Try Free 18-Page PDF Sample</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ 487 Total Print-Ready Pages</span>
+          <span>✓ Instant Worldwide PDF Download</span>
+          <span>✓ Print Unlimited Personal Copies</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/gumroad_trilogy_1280x720.png" alt="Clear Mind Press Collector's Trilogy — Volumes 1, 2, and 3" />
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why Puzzle Lovers Switch to Clear Mind Press</h2>
+        <p>Most "large print" books shrink clues, cram two grids per page, and ship unverified puzzles with broken solutions. We engineered every page from scratch.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <h3>Braille Institute Typography</h3>
+          <p>Typeset in <strong>Atkinson Hyperlegible</strong> so easily confused characters (1, I, l, 0, O, 6, 8, 9) stay unmistakable even in warm evening lamp light.</p>
+        </div>
+        <div class="pillar">
+          <h3>Dual-Solver Verified Math</h3>
+          <p>All 300 puzzles—Logic Grids, Calcudoku, Train-Tracks, Nonograms, and Kakuro—passed two independent solvers verifying exactly 1 unique logical solution.</p>
+        </div>
+        <div class="pillar">
+          <h3>Exact 8.5 × 11 in US Letter</h3>
+          <p>Print single pages or entire chapters at home at 100% scale. Includes illustrated step-by-step walkthrough guides and oversized easy-read Answer Keys.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trilogy" style="padding-top: 16px;">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Choose a Single Volume or Save 28% on the Complete Trilogy</h2>
+        <p>Instant PDF download right after checkout. Works on any home printer, tablet, or senior-center activity room.</p>
+      </div>
+      <div class="books">
+        <article class="book-card">
+          <div class="book-top v1">
+            <img src="assets/cover_vol1.jpg" alt="Volume 1: True Large Print Logic Grid and Calcudoku Puzzles" />
+          </div>
+          <div class="book-body">
+            <div class="vol-tag">Volume 1 · Oxford Navy Edition</div>
+            <h3>Logic Grid &amp; Calcudoku Puzzles</h3>
+            <p class="book-meta">173 Printable Pages · 100 Verified Puzzles</p>
+            <ul class="book-list">
+              <li>40 original Logic Grid mysteries (3×4 &amp; two-page facing 4×4 spreads)</li>
+              <li>60 giant Calcudoku (Mathdoku) grids (4×4, 5×5, 6×6)</li>
+              <li>Two illustrated walkthrough guides + Giant Answer Key</li>
+            </ul>
+            <div class="price-row">
+              <span class="price">$6.99</span>
+              <span class="price-note">Instant Printable PDF</span>
+            </div>
+            <a class="btn btn-navy" href="https://matiascorrea6.gumroad.com/l/ejxipq" target="_blank" rel="noopener">Buy Volume 1 PDF</a>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="book-top v2">
+            <img src="assets/cover_vol2.jpg" alt="Volume 2: True Large Print Logic Grid and Train-Track Puzzles" />
+          </div>
+          <div class="book-body">
+            <div class="vol-tag">Volume 2 · Deep Emerald Edition</div>
+            <h3>Logic Grid &amp; Train-Track Puzzles</h3>
+            <p class="book-meta">173 Printable Pages · 100 Verified Puzzles</p>
+            <ul class="book-list">
+              <li>40 brand-new Logic Grid mysteries (zero overlap with Vol. 1)</li>
+              <li>60 classic British-style Train-Track railway puzzles (6×6 to 8×8)</li>
+              <li>No math beyond simple counting + Illustrated 5×5 Guide</li>
+            </ul>
+            <div class="price-row">
+              <span class="price">$6.99</span>
+              <span class="price-note">Instant Printable PDF</span>
+            </div>
+            <a class="btn btn-navy" href="https://matiascorrea6.gumroad.com/l/xxvzmz" target="_blank" rel="noopener">Buy Volume 2 PDF</a>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="book-top v3">
+            <img src="assets/cover_vol3.jpg" alt="Volume 3: True Large Print Nonograms and Kakuro Puzzles" />
+          </div>
+          <div class="book-body">
+            <div class="vol-tag">Volume 3 · Heritage Burgundy Edition</div>
+            <h3>Nonograms &amp; Kakuro Puzzles</h3>
+            <p class="book-meta">141 Printable Pages · 100 Verified Puzzles</p>
+            <ul class="book-list">
+              <li>40 real recognizable picture Nonograms (sailboat, owl, lighthouse…)</li>
+              <li>60 giant cross-sum Kakuro grids (6×6, 7×7, 8×8)</li>
+              <li>Two illustrated guides + Revealed-Picture Answer Key</li>
+            </ul>
+            <div class="price-row">
+              <span class="price">$6.99</span>
+              <span class="price-note">Instant Printable PDF</span>
+            </div>
+            <a class="btn btn-navy" href="https://matiascorrea6.gumroad.com/l/kbxcpb" target="_blank" rel="noopener">Buy Volume 3 PDF</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples" class="samples-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Look Inside the Real Print Pages</h2>
+        <p>Every grid is crisp vector geometry—zero blurry scans. Download our free 18-page PDF sampler to print and test on your own printer first.</p>
+      </div>
+      <div class="samples-grid">
+        <div class="sample-card">
+          <img src="assets/sample_vol1_3.jpg" alt="Volume 1 Logic Grid full-page sample" />
+          <span>Vol. 1 — Full-Page Logic Grid &amp; Clue Table</span>
+        </div>
+        <div class="sample-card">
+          <img src="assets/sample_vol2_3.jpg" alt="Volume 2 Logic Grid and Train-Track sample" />
+          <span>Vol. 2 — Large-Print Deductive &amp; Railway Grids</span>
+        </div>
+        <div class="sample-card">
+          <img src="assets/sample_vol3_3.jpg" alt="Volume 3 Nonogram and Kakuro full-page sample" />
+          <span>Vol. 3 — Crisp 10×10 / 12×12 Picture Nonograms</span>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 32px;">
+        <a class="btn btn-outline" href="ClearMindPress_Free_Sample_Pack.pdf" target="_blank" rel="noopener">Download Free 18-Page Printable Sample Pack (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="bundle-box">
+        <div>
+          <span class="eyebrow">Best Value · Save $5.98</span>
+          <h2>Get the Complete 3-Book Collector's Trilogy</h2>
+          <p>All three volumes in one instant download ZIP: 300 dual-solver verified puzzles, 487 crisp US Letter pages, illustrated walkthrough guides, and oversized Answer Keys. Print your favorite puzzles as many times as you like.</p>
+          <p style="font-size: 15px; color: #b7c4ce; margin-bottom: 0;">Paperback print editions by M. E. Correa coming soon on Amazon Books. Printable Home Editions available worldwide right now.</p>
+        </div>
+        <div class="bundle-cta">
+          <div class="bundle-price">$14.99</div>
+          <div class="bundle-strike"><s>$20.97 separately</s> · One-time USD payment</div>
+          <a class="btn btn-gold" style="width: 100%;" href="https://matiascorrea6.gumroad.com/l/xrwxzj" target="_blank" rel="noopener">Download Complete Trilogy Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong>Clear Mind Press</strong> · By M. E. Correa · True Large Print Brain Fitness Series</div>
+      <div>
+        <a href="./kakuro-magic-sum-cheat-sheet.html">Kakuro Cheat Sheet</a> ·
+        <a href="./free-large-print-logic-grid-puzzle.html">Free Logic Grid</a> ·
+        <a href="./free-large-print-calcudoku-printable.html">Free Calcudoku</a> ·
+        <a href="./free-large-print-train-track-puzzle.html">Free Train-Track</a> ·
+        <a href="./free-large-print-nonogram-printable.html">Free Nonogram</a> ·
+        <a href="./free-1960s-1970s-trivia-printable.html">60s &amp; 70s Trivia</a> ·
+        <a href="./free-large-print-cryptogram-word-ladder.html">Cryptogram &amp; Ladders</a> ·
+        <a href="./free-zero-stress-monthly-budget-worksheet.html">Budget Worksheet</a> ·
+        <a href="mailto:support@lumagoods.store">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

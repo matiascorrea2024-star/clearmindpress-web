@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Kakuro Magic Sum Cheat Sheet (2–8 Cells, Printable) | Clear Mind Press</title>
+  <meta name="description" content="Free interactive Kakuro Magic Sum lookup table and printable cheat sheet for 2-cell through 8-cell runs. Mathematically verified by Clear Mind Press." />
+  <link rel="canonical" href="https://matiascorrea2024-star.github.io/clearmindpress-web/kakuro-magic-sum-cheat-sheet.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+:root { --bg:#faf8f4; --ink:#121c24; --muted:#4b5a67; --navy:#0b202c; --gold:#b88b26; --gold-b:#d4af37; --border:#e5dfd2; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:"Atkinson Hyperlegible",-apple-system,sans-serif; font-size:18px; line-height:1.6; overflow-x:clip; }
+.wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+header.nav { background:var(--navy); color:#faf8f4; border-bottom:2px solid var(--gold-b); padding:14px 0; }
+.nav-in { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+.brand { font-family:Georgia,serif; font-size:24px; font-weight:700; text-decoration:none; color:#faf8f4; }
+.brand span { color:var(--gold-b); }
+.btn { display:inline-block; padding:11px 20px; border-radius:8px; font-weight:700; text-decoration:none; cursor:pointer; border:0; font-size:16px; }
+.btn-gold { background:var(--gold-b); color:#101920; }
+.btn-navy { background:var(--navy); color:#fff; }
+.btn-outline { border:2px solid var(--navy); color:var(--navy); background:transparent; }
+main { padding:42px 0 60px; }
+h1 { font-family:Georgia,serif; font-size:clamp(30px,4vw,44px); color:var(--navy); line-height:1.15; margin:0 0 12px; }
+.lead { color:var(--muted); font-size:19px; margin:0 0 26px; }
+.card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:26px; margin-bottom:26px; }
+.puz-img { max-width:540px; width:100%; height:auto; display:block; margin:16px auto; border:1px solid #d7dde3; border-radius:8px; }
+.cta-bar { background:linear-gradient(135deg,#0b202c,#172f29); color:#faf8f4; border:2px solid var(--gold-b); border-radius:14px; padding:28px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px; margin-top:34px; }
+.cta-bar h2 { margin:0 0 6px; font-family:Georgia,serif; font-size:26px; }
+.cta-bar p { margin:0; color:#d5e0e8; font-size:16px; max-width:520px; }
+details { background:#f5f1e6; border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin-top:18px; }
+summary { font-weight:700; cursor:pointer; color:var(--navy); }
+table { width:100%; border-collapse:collapse; margin-top:14px; font-size:16px; }
+th,td { border:1px solid #d5dbe0; padding:8px 12px; text-align:left; }
+th { background:#eef2f5; }
+.controls { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px; align-items:center; }
+select, input[type=number] { padding:9px 12px; font-size:16px; border:1px solid #b9c4ce; border-radius:8px; }
+footer { background:var(--navy); color:#c7d4dd; padding:26px 0; font-size:15px; }
+footer a { color:var(--gold-b); }
+@media print { header.nav, .no-print, .cta-bar, footer { display:none !important; } body { background:#fff; } .card { border:0; padding:0; } }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="./">CLEAR MIND <span>PRESS</span></a>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
+        <a href="./ClearMindPress_Free_Sample_Pack.pdf" style="color:#e2e8ed;text-decoration:none;font-size:15px;">Free 18-Page PDF</a>
+        <a class="btn btn-gold" href="https://matiascorrea6.gumroad.com/l/xrwxzj" target="_blank" rel="noopener">Get 300-Puzzle Trilogy — $14.99</a>
+      </div>
+    </div>
+  </header>
+  <main><div class="wrap">
+<h1>Interactive Kakuro Magic Sum Cheat Sheet (2 to 8 Cells)</h1>
+<p class="lead">Instantly look up every mathematically valid distinct-digit combination (1–9) for any Kakuro run length and target sum, or print the complete unique Magic Sum reference table.</p>
+<div class="card">
+  <div class="controls no-print">
+    <label><strong>Run Length (Cells):</strong>
+      <select id="selCells">
+        <option value="2">2 cells</option><option value="3" selected>3 cells</option>
+        <option value="4">4 cells</option><option value="5">5 cells</option>
+        <option value="6">6 cells</option><option value="7">7 cells</option><option value="8">8 cells</option>
+      </select>
+    </label>
+    <label><strong>Filter Sum (optional):</strong>
+      <input id="inpSum" type="number" min="3" max="44" placeholder="All sums" style="width:120px;" />
+    </label>
+    <label><input id="chkUnique" type="checkbox" checked /> Unique &amp; 2-Way Magic Sums only</label>
+    <button class="btn btn-navy" onclick="window.print()">Print Cheat Sheet</button>
+  </div>
+  <div id="tblWrap"></div>
+</div>
+
+<div class="cta-bar">
+  <div>
+    <h2>Want 300 Giant, Dual-Solver Verified Puzzles?</h2>
+    <p>Download all 3 Clear Mind Press volumes (487 US Letter pages — Logic Grids, Calcudoku, Train-Tracks, Nonograms &amp; Kakuro) in true Atkinson Hyperlegible large print. Print unlimited copies at home.</p>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;">
+    <a class="btn btn-gold" href="https://matiascorrea6.gumroad.com/l/xrwxzj" target="_blank" rel="noopener">Get Complete Trilogy ($14.99)</a>
+    <a class="btn btn-outline" style="color:#faf8f4;border-color:#d4af37;" href="./ClearMindPress_Free_Sample_Pack.pdf" target="_blank" rel="noopener">Free 18-Page Sampler</a>
+  </div>
+</div>
+
+<script>
+const DATA = {"2": {"3": [[1, 2]], "4": [[1, 3]], "5": [[1, 4], [2, 3]], "6": [[1, 5], [2, 4]], "7": [[1, 6], [2, 5], [3, 4]], "8": [[1, 7], [2, 6], [3, 5]], "9": [[1, 8], [2, 7], [3, 6], [4, 5]], "10": [[1, 9], [2, 8], [3, 7], [4, 6]], "11": [[2, 9], [3, 8], [4, 7], [5, 6]], "12": [[3, 9], [4, 8], [5, 7]], "13": [[4, 9], [5, 8], [6, 7]], "14": [[5, 9], [6, 8]], "15": [[6, 9], [7, 8]], "16": [[7, 9]], "17": [[8, 9]]}, "3": {"6": [[1, 2, 3]], "7": [[1, 2, 4]], "8": [[1, 2, 5], [1, 3, 4]], "9": [[1, 2, 6], [1, 3, 5], [2, 3, 4]], "10": [[1, 2, 7], [1, 3, 6], [1, 4, 5], [2, 3, 5]], "11": [[1, 2, 8], [1, 3, 7], [1, 4, 6], [2, 3, 6], [2, 4, 5]], "12": [[1, 2, 9], [1, 3, 8], [1, 4, 7], [1, 5, 6], [2, 3, 7], [2, 4, 6], [3, 4, 5]], "13": [[1, 3, 9], [1, 4, 8], [1, 5, 7], [2, 3, 8], [2, 4, 7], [2, 5, 6], [3, 4, 6]], "14": [[1, 4, 9], [1, 5, 8], [1, 6, 7], [2, 3, 9], [2, 4, 8], [2, 5, 7], [3, 4, 7], [3, 5, 6]], "15": [[1, 5, 9], [1, 6, 8], [2, 4, 9], [2, 5, 8], [2, 6, 7], [3, 4, 8], [3, 5, 7], [4, 5, 6]], "16": [[1, 6, 9], [1, 7, 8], [2, 5, 9], [2, 6, 8], [3, 4, 9], [3, 5, 8], [3, 6, 7], [4, 5, 7]], "17": [[1, 7, 9], [2, 6, 9], [2, 7, 8], [3, 5, 9], [3, 6, 8], [4, 5, 8], [4, 6, 7]], "18": [[1, 8, 9], [2, 7, 9], [3, 6, 9], [3, 7, 8], [4, 5, 9], [4, 6, 8], [5, 6, 7]], "19": [[2, 8, 9], [3, 7, 9], [4, 6, 9], [4, 7, 8], [5, 6, 8]], "20": [[3, 8, 9], [4, 7, 9], [5, 6, 9], [5, 7, 8]], "21": [[4, 8, 9], [5, 7, 9], [6, 7, 8]], "22": [[5, 8, 9], [6, 7, 9]], "23": [[6, 8, 9]], "24": [[7, 8, 9]]}, "4": {"10": [[1, 2, 3, 4]], "11": [[1, 2, 3, 5]], "12": [[1, 2, 3, 6], [1, 2, 4, 5]], "13": [[1, 2, 3, 7], [1, 2, 4, 6], [1, 3, 4, 5]], "14": [[1, 2, 3, 8], [1, 2, 4, 7], [1, 2, 5, 6], [1, 3, 4, 6], [2, 3, 4, 5]], "15": [[1, 2, 3, 9], [1, 2, 4, 8], [1, 2, 5, 7], [1, 3, 4, 7], [1, 3, 5, 6], [2, 3, 4, 6]], "16": [[1, 2, 4, 9], [1, 2, 5, 8], [1, 2, 6, 7], [1, 3, 4, 8], [1, 3, 5, 7], [1, 4, 5, 6], [2, 3, 4, 7], [2, 3, 5, 6]], "17": [[1, 2, 5, 9], [1, 2, 6, 8], [1, 3, 4, 9], [1, 3, 5, 8], [1, 3, 6, 7], [1, 4, 5, 7], [2, 3, 4, 8], [2, 3, 5, 7], [2, 4, 5, 6]], "18": [[1, 2, 6, 9], [1, 2, 7, 8], [1, 3, 5, 9], [1, 3, 6, 8], [1, 4, 5, 8], [1, 4, 6, 7], [2, 3, 4, 9], [2, 3, 5, 8], [2, 3, 6, 7], [2, 4, 5, 7], [3, 4, 5, 6]], "19": [[1, 2, 7, 9], [1, 3, 6, 9], [1, 3, 7, 8], [1, 4, 5, 9], [1, 4, 6, 8], [1, 5, 6, 7], [2, 3, 5, 9], [2, 3, 6, 8], [2, 4, 5, 8], [2, 4, 6, 7], [3, 4, 5, 7]], "20": [[1, 2, 8, 9], [1, 3, 7, 9], [1, 4, 6, 9], [1, 4, 7, 8], [1, 5, 6, 8], [2, 3, 6, 9], [2, 3, 7, 8], [2, 4, 5, 9], [2, 4, 6, 8], [2, 5, 6, 7], [3, 4, 5, 8], [3, 4, 6, 7]], "21": [[1, 3, 8, 9], [1, 4, 7, 9], [1, 5, 6, 9], [1, 5, 7, 8], [2, 3, 7, 9], [2, 4, 6, 9], [2, 4, 7, 8], [2, 5, 6, 8], [3, 4, 5, 9], [3, 4, 6, 8], [3, 5, 6, 7]], "22": [[1, 4, 8, 9], [1, 5, 7, 9], [1, 6, 7, 8], [2, 3, 8, 9], [2, 4, 7, 9], [2, 5, 6, 9], [2, 5, 7, 8], [3, 4, 6, 9], [3, 4, 7, 8], [3, 5, 6, 8], [4, 5, 6, 7]], "23": [[1, 5, 8, 9], [1, 6, 7, 9], [2, 4, 8, 9], [2, 5, 7, 9], [2, 6, 7, 8], [3, 4, 7, 9], [3, 5, 6, 9], [3, 5, 7, 8], [4, 5, 6, 8]], "24": [[1, 6, 8, 9], [2, 5, 8, 9], [2, 6, 7, 9], [3, 4, 8, 9], [3, 5, 7, 9], [3, 6, 7, 8], [4, 5, 6, 9], [4, 5, 7, 8]], "25": [[1, 7, 8, 9], [2, 6, 8, 9], [3, 5, 8, 9], [3, 6, 7, 9], [4, 5, 7, 9], [4, 6, 7, 8]], "26": [[2, 7, 8, 9], [3, 6, 8, 9], [4, 5, 8, 9], [4, 6, 7, 9], [5, 6, 7, 8]], "27": [[3, 7, 8, 9], [4, 6, 8, 9], [5, 6, 7, 9]], "28": [[4, 7, 8, 9], [5, 6, 8, 9]], "29": [[5, 7, 8, 9]], "30": [[6, 7, 8, 9]]}, "5": {"15": [[1, 2, 3, 4, 5]], "16": [[1, 2, 3, 4, 6]], "17": [[1, 2, 3, 4, 7], [1, 2, 3, 5, 6]], "18": [[1, 2, 3, 4, 8], [1, 2, 3, 5, 7], [1, 2, 4, 5, 6]], "19": [[1, 2, 3, 4, 9], [1, 2, 3, 5, 8], [1, 2, 3, 6, 7], [1, 2, 4, 5, 7], [1, 3, 4, 5, 6]], "20": [[1, 2, 3, 5, 9], [1, 2, 3, 6, 8], [1, 2, 4, 5, 8], [1, 2, 4, 6, 7], [1, 3, 4, 5, 7], [2, 3, 4, 5, 6]], "21": [[1, 2, 3, 6, 9], [1, 2, 3, 7, 8], [1, 2, 4, 5, 9], [1, 2, 4, 6, 8], [1, 2, 5, 6, 7], [1, 3, 4, 5, 8], [1, 3, 4, 6, 7], [2, 3, 4, 5, 7]], "22": [[1, 2, 3, 7, 9], [1, 2, 4, 6, 9], [1, 2, 4, 7, 8], [1, 2, 5, 6, 8], [1, 3, 4, 5, 9], [1, 3, 4, 6, 8], [1, 3, 5, 6, 7], [2, 3, 4, 5, 8], [2, 3, 4, 6, 7]], "23": [[1, 2, 3, 8, 9], [1, 2, 4, 7, 9], [1, 2, 5, 6, 9], [1, 2, 5, 7, 8], [1, 3, 4, 6, 9], [1, 3, 4, 7, 8], [1, 3, 5, 6, 8], [1, 4, 5, 6, 7], [2, 3, 4, 5, 9], [2, 3, 4, 6, 8], [2, 3, 5, 6, 7]], "24": [[1, 2, 4, 8, 9], [1, 2, 5, 7, 9], [1, 2, 6, 7, 8], [1, 3, 4, 7, 9], [1, 3, 5, 6, 9], [1, 3, 5, 7, 8], [1, 4, 5, 6, 8], [2, 3, 4, 6, 9], [2, 3, 4, 7, 8], [2, 3, 5, 6, 8], [2, 4, 5, 6, 7]], "25": [[1, 2, 5, 8, 9], [1, 2, 6, 7, 9], [1, 3, 4, 8, 9], [1, 3, 5, 7, 9], [1, 3, 6, 7, 8], [1, 4, 5, 6, 9], [1, 4, 5, 7, 8], [2, 3, 4, 7, 9], [2, 3, 5, 6, 9], [2, 3, 5, 7, 8], [2, 4, 5, 6, 8], [3, 4, 5, 6, 7]], "26": [[1, 2, 6, 8, 9], [1, 3, 5, 8, 9], [1, 3, 6, 7, 9], [1, 4, 5, 7, 9], [1, 4, 6, 7, 8], [2, 3, 4, 8, 9], [2, 3, 5, 7, 9], [2, 3, 6, 7, 8], [2, 4, 5, 6, 9], [2, 4, 5, 7, 8], [3, 4, 5, 6, 8]], "27": [[1, 2, 7, 8, 9], [1, 3, 6, 8, 9], [1, 4, 5, 8, 9], [1, 4, 6, 7, 9], [1, 5, 6, 7, 8], [2, 3, 5, 8, 9], [2, 3, 6, 7, 9], [2, 4, 5, 7, 9], [2, 4, 6, 7, 8], [3, 4, 5, 6, 9], [3, 4, 5, 7, 8]], "28": [[1, 3, 7, 8, 9], [1, 4, 6, 8, 9], [1, 5, 6, 7, 9], [2, 3, 6, 8, 9], [2, 4, 5, 8, 9], [2, 4, 6, 7, 9], [2, 5, 6, 7, 8], [3, 4, 5, 7, 9], [3, 4, 6, 7, 8]], "29": [[1, 4, 7, 8, 9], [1, 5, 6, 8, 9], [2, 3, 7, 8, 9], [2, 4, 6, 8, 9], [2, 5, 6, 7, 9], [3, 4, 5, 8, 9], [3, 4, 6, 7, 9], [3, 5, 6, 7, 8]], "30": [[1, 5, 7, 8, 9], [2, 4, 7, 8, 9], [2, 5, 6, 8, 9], [3, 4, 6, 8, 9], [3, 5, 6, 7, 9], [4, 5, 6, 7, 8]], "31": [[1, 6, 7, 8, 9], [2, 5, 7, 8, 9], [3, 4, 7, 8, 9], [3, 5, 6, 8, 9], [4, 5, 6, 7, 9]], "32": [[2, 6, 7, 8, 9], [3, 5, 7, 8, 9], [4, 5, 6, 8, 9]], "33": [[3, 6, 7, 8, 9], [4, 5, 7, 8, 9]], "34": [[4, 6, 7, 8, 9]], "35": [[5, 6, 7, 8, 9]]}, "6": {"21": [[1, 2, 3, 4, 5, 6]], "22": [[1, 2, 3, 4, 5, 7]], "23": [[1, 2, 3, 4, 5, 8], [1, 2, 3, 4, 6, 7]], "24": [[1, 2, 3, 4, 5, 9], [1, 2, 3, 4, 6, 8], [1, 2, 3, 5, 6, 7]], "25": [[1, 2, 3, 4, 6, 9], [1, 2, 3, 4, 7, 8], [1, 2, 3, 5, 6, 8], [1, 2, 4, 5, 6, 7]], "26": [[1, 2, 3, 4, 7, 9], [1, 2, 3, 5, 6, 9], [1, 2, 3, 5, 7, 8], [1, 2, 4, 5, 6, 8], [1, 3, 4, 5, 6, 7]], "27": [[1, 2, 3, 4, 8, 9], [1, 2, 3, 5, 7, 9], [1, 2, 3, 6, 7, 8], [1, 2, 4, 5, 6, 9], [1, 2, 4, 5, 7, 8], [1, 3, 4, 5, 6, 8], [2, 3, 4, 5, 6, 7]], "28": [[1, 2, 3, 5, 8, 9], [1, 2, 3, 6, 7, 9], [1, 2, 4, 5, 7, 9], [1, 2, 4, 6, 7, 8], [1, 3, 4, 5, 6, 9], [1, 3, 4, 5, 7, 8], [2, 3, 4, 5, 6, 8]], "29": [[1, 2, 3, 6, 8, 9], [1, 2, 4, 5, 8, 9], [1, 2, 4, 6, 7, 9], [1, 2, 5, 6, 7, 8], [1, 3, 4, 5, 7, 9], [1, 3, 4, 6, 7, 8], [2, 3, 4, 5, 6, 9], [2, 3, 4, 5, 7, 8]], "30": [[1, 2, 3, 7, 8, 9], [1, 2, 4, 6, 8, 9], [1, 2, 5, 6, 7, 9], [1, 3, 4, 5, 8, 9], [1, 3, 4, 6, 7, 9], [1, 3, 5, 6, 7, 8], [2, 3, 4, 5, 7, 9], [2, 3, 4, 6, 7, 8]], "31": [[1, 2, 4, 7, 8, 9], [1, 2, 5, 6, 8, 9], [1, 3, 4, 6, 8, 9], [1, 3, 5, 6, 7, 9], [1, 4, 5, 6, 7, 8], [2, 3, 4, 5, 8, 9], [2, 3, 4, 6, 7, 9], [2, 3, 5, 6, 7, 8]], "32": [[1, 2, 5, 7, 8, 9], [1, 3, 4, 7, 8, 9], [1, 3, 5, 6, 8, 9], [1, 4, 5, 6, 7, 9], [2, 3, 4, 6, 8, 9], [2, 3, 5, 6, 7, 9], [2, 4, 5, 6, 7, 8]], "33": [[1, 2, 6, 7, 8, 9], [1, 3, 5, 7, 8, 9], [1, 4, 5, 6, 8, 9], [2, 3, 4, 7, 8, 9], [2, 3, 5, 6, 8, 9], [2, 4, 5, 6, 7, 9], [3, 4, 5, 6, 7, 8]], "34": [[1, 3, 6, 7, 8, 9], [1, 4, 5, 7, 8, 9], [2, 3, 5, 7, 8, 9], [2, 4, 5, 6, 8, 9], [3, 4, 5, 6, 7, 9]], "35": [[1, 4, 6, 7, 8, 9], [2, 3, 6, 7, 8, 9], [2, 4, 5, 7, 8, 9], [3, 4, 5, 6, 8, 9]], "36": [[1, 5, 6, 7, 8, 9], [2, 4, 6, 7, 8, 9], [3, 4, 5, 7, 8, 9]], "37": [[2, 5, 6, 7, 8, 9], [3, 4, 6, 7, 8, 9]], "38": [[3, 5, 6, 7, 8, 9]], "39": [[4, 5, 6, 7, 8, 9]]}, "7": {"28": [[1, 2, 3, 4, 5, 6, 7]], "29": [[1, 2, 3, 4, 5, 6, 8]], "30": [[1, 2, 3, 4, 5, 6, 9], [1, 2, 3, 4, 5, 7, 8]], "31": [[1, 2, 3, 4, 5, 7, 9], [1, 2, 3, 4, 6, 7, 8]], "32": [[1, 2, 3, 4, 5, 8, 9], [1, 2, 3, 4, 6, 7, 9], [1, 2, 3, 5, 6, 7, 8]], "33": [[1, 2, 3, 4, 6, 8, 9], [1, 2, 3, 5, 6, 7, 9], [1, 2, 4, 5, 6, 7, 8]], "34": [[1, 2, 3, 4, 7, 8, 9], [1, 2, 3, 5, 6, 8, 9], [1, 2, 4, 5, 6, 7, 9], [1, 3, 4, 5, 6, 7, 8]], "35": [[1, 2, 3, 5, 7, 8, 9], [1, 2, 4, 5, 6, 8, 9], [1, 3, 4, 5, 6, 7, 9], [2, 3, 4, 5, 6, 7, 8]], "36": [[1, 2, 3, 6, 7, 8, 9], [1, 2, 4, 5, 7, 8, 9], [1, 3, 4, 5, 6, 8, 9], [2, 3, 4, 5, 6, 7, 9]], "37": [[1, 2, 4, 6, 7, 8, 9], [1, 3, 4, 5, 7, 8, 9], [2, 3, 4, 5, 6, 8, 9]], "38": [[1, 2, 5, 6, 7, 8, 9], [1, 3, 4, 6, 7, 8, 9], [2, 3, 4, 5, 7, 8, 9]], "39": [[1, 3, 5, 6, 7, 8, 9], [2, 3, 4, 6, 7, 8, 9]], "40": [[1, 4, 5, 6, 7, 8, 9], [2, 3, 5, 6, 7, 8, 9]], "41": [[2, 4, 5, 6, 7, 8, 9]], "42": [[3, 4, 5, 6, 7, 8, 9]]}, "8": {"36": [[1, 2, 3, 4, 5, 6, 7, 8]], "37": [[1, 2, 3, 4, 5, 6, 7, 9]], "38": [[1, 2, 3, 4, 5, 6, 8, 9]], "39": [[1, 2, 3, 4, 5, 7, 8, 9]], "40": [[1, 2, 3, 4, 6, 7, 8, 9]], "41": [[1, 2, 3, 5, 6, 7, 8, 9]], "42": [[1, 2, 4, 5, 6, 7, 8, 9]], "43": [[1, 3, 4, 5, 6, 7, 8, 9]], "44": [[2, 3, 4, 5, 6, 7, 8, 9]]}};
+function render() {
+  const k = document.getElementById('selCells').value;
+  const fSum = document.getElementById('inpSum').value.trim();
+  const onlyMagic = document.getElementById('chkUnique').checked;
+  const entries = Object.entries(DATA[k] || {});
+  let rows = '';
+  for (const [sum, combs] of entries) {
+    if (fSum && sum !== fSum) continue;
+    if (onlyMagic && !fSum && combs.length > 2) continue;
+    const badge = combs.length === 1 ? '<strong>UNIQUE</strong>' : (combs.length === 2 ? '2-Way' : combs.length + ' ways');
+    const txt = combs.map(c => c.join(' + ')).join(' &nbsp;|&nbsp; ');
+    rows += '<tr><td><strong>' + sum + '</strong></td><td>' + badge + '</td><td><code>' + txt + '</code></td></tr>';
+  }
+  document.getElementById('tblWrap').innerHTML = rows
+    ? '<table><thead><tr><th>Target Sum</th><th>Constraint</th><th>Valid Distinct Digit Sets (1–9)</th></tr></thead><tbody>' + rows + '</tbody></table>'
+    : '<p>No valid combinations for that run length and sum.</p>';
+}
+['selCells','inpSum','chkUnique'].forEach(id => document.getElementById(id).addEventListener('input', render));
+render();
+</script>
+</div></main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <div><strong>Clear Mind Press</strong> · True Large Print Brain Fitness Series</div>
+      <div>
+        <a href="./">Home</a> ·
+        <a href="./kakuro-magic-sum-cheat-sheet.html">Kakuro Cheat Sheet</a> ·
+        <a href="./free-large-print-logic-grid-puzzle.html">Free Logic Grid</a> ·
+        <a href="./free-large-print-calcudoku-printable.html">Free Calcudoku</a> ·
+        <a href="./free-large-print-train-track-puzzle.html">Free Train-Track</a> ·
+        <a href="./free-large-print-nonogram-printable.html">Free Nonogram</a> ·
+        <a href="./free-1960s-1970s-trivia-printable.html">60s &amp; 70s Trivia</a> ·
+        <a href="./free-large-print-cryptogram-word-ladder.html">Cryptogram &amp; Ladders</a> ·
+        <a href="./free-zero-stress-monthly-budget-worksheet.html">Budget Worksheet</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
