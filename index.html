@@ -32,7 +32,7 @@
     .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 16px; flex-wrap: wrap; }
     .brand { font-family: "Cormorant Garamond", Georgia, serif; font-size: 26px; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; color: #faf8f4; }
     .brand span { color: var(--gold-bright); }
-    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 16px; }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 16px; flex-wrap: wrap; }
     .nav-links a { text-decoration: none; color: #e2e8ed; }
     .nav-links a:hover { color: var(--gold-bright); }
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 22px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 17px; transition: transform .15s ease, filter .15s ease; }
@@ -109,6 +109,7 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#top">CLEAR MIND <span>PRESS</span></a>
       <nav class="nav-links">
+        <a href="#holiday">Holiday Mystery Gifts</a>
         <a href="#trilogy">The 3 Volumes</a>
         <a href="#samples">Inside Pages</a>
         <a href="ClearMindPress_Free_Sample_Pack.pdf" target="_blank" rel="noopener">Free 18-Page Sampler</a>
@@ -322,7 +323,7 @@
         </div>
       </div>
 
-      <div class="bundle-box" style="margin-top: 48px; border-color: #D8C28D; background: linear-gradient(135deg, #102B25, #5A1822);">
+      <div id="holiday" class="bundle-box" style="margin-top: 48px; border-color: #D8C28D; background: linear-gradient(135deg, #102B25, #5A1822);">
         <div>
           <span class="eyebrow" style="background: #762F38; color: #FAF8F2; border-color: #D8C28D;">Live on Amazon · Holiday 2026 Collectible Pair · The Christmas Mystery Society</span>
           <h2 style="color: #D8C28D;">Two Cozy Christmas Mystery Books (288 Pages · 122 Verified Challenges)</h2>
@@ -336,9 +337,9 @@
             <a class="btn btn-outline-light" href="./midnight-express-party-pack.html">Free Book 2 Party Pack</a>
           </div>
         </div>
-        <div class="bundle-cta" style="display: flex; gap: 12px; justify-content: center; align-items: center;">
-          <img src="assets/mistletoe-manor-cover.png" alt="Book 1: Snowed In at Mistletoe Manor" style="width: 128px; border-radius: 5px; border: 1.5px solid #D8C28D;" />
-          <img src="assets/midnight-express-cover.png" alt="Book 2: The Last Midnight Express" style="width: 128px; border-radius: 5px; border: 1.5px solid #D8C28D;" />
+        <div class="bundle-cta" style="display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;">
+          <img src="assets/mistletoe-manor-cover.png" alt="Book 1: Snowed In at Mistletoe Manor" style="width: min(128px, calc(50% - 6px)); height: auto; border-radius: 5px; border: 1.5px solid #D8C28D;" />
+          <img src="assets/midnight-express-cover.png" alt="Book 2: The Last Midnight Express" style="width: min(128px, calc(50% - 6px)); height: auto; border-radius: 5px; border: 1.5px solid #D8C28D;" />
         </div>
       </div>
 
