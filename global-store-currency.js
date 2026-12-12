@@ -65,7 +65,8 @@
             .replace(/currency_code=[A-Z]{3}/i, "currency_code=" + m.code);
           a.setAttribute("href", nextHref);
           if (m.code !== "USD") {
-            a.textContent = origTxt.replace("$" + am[1], m.sym + locAmt.replace(/\.00$/, "") + " " + m.code);
+            var amtEsc = am[1].replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            a.textContent = origTxt.replace(new RegExp("\\$" + amtEsc + "(?!\\d)"), m.sym + locAmt.replace(/\.00$/, "") + " " + m.code);
           } else {
             a.textContent = origTxt;
           }
