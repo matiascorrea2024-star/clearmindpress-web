@@ -9,6 +9,11 @@
     MX: { code: "MXN", sym: "MX$", amz: "www.amazon.com.mx", label: "MX (MX$ MXN)", rate: 18.6 }
   };
 
+  var ASIN_EXCLUDED_MARKETS = {
+    // B0HV11F938 (The Last Midnight Express) returns 404 on amazon.com.mx; fall back to .com
+    B0HV11F938: { MX: true }
+  };
+
   function detectMarket() {
     try {
       var q = new URLSearchParams(location.search).get("market");
@@ -39,13 +44,19 @@
     var m = MARKETS[mKey] || MARKETS.US;
     try { localStorage.setItem("cmp_market", mKey); } catch (_) {}
 
-    // 1. Rewrite Amazon /dp/ links to local Prime storefront (same KDP ASIN works across all Amazon stores!)
+    // 1. Rewrite Amazon /dp/ links to local Prime storefront (fall back to orig .com when ASIN is unavailable in market)
     document.querySelectorAll('a[href*="amazon."]').forEach(function (a) {
       if (a.dataset.keepStore === "1") return;
       var orig = a.dataset.origHref || a.getAttribute("href") || "";
       a.dataset.origHref = orig;
-      if (orig.indexOf("/dp/") > -1) {
-        a.setAttribute("href", orig.replace(/https?:\/\/www\.amazon\.[a-z.]+/i, "https://" + m.amz));
+      var dpMatch = orig.match(/\/dp\/([A-Z0-9]{10})/i);
+      if (dpMatch) {
+        var asin = dpMatch[1].toUpperCase();
+        if (ASIN_EXCLUDED_MARKETS[asin] && ASIN_EXCLUDED_MARKETS[asin][mKey]) {
+          a.setAttribute("href", orig);
+        } else {
+          a.setAttribute("href", orig.replace(/https?:\/\/www\.amazon\.[a-z.]+/i, "https://" + m.amz));
+        }
       }
     });
 
