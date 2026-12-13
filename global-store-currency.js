@@ -11,7 +11,9 @@
 
   var ASIN_EXCLUDED_MARKETS = {
     // B0HV11F938 (The Last Midnight Express) returns 404 on amazon.com.mx; fall back to .com
-    B0HV11F938: { MX: true }
+    B0HV11F938: { MX: true },
+    // B0HV1FVWBR (Mistletoe Manor Hardcover) returns 404 on amazon.com.au; fall back to .com
+    B0HV1FVWBR: { AU: true }
   };
 
   function detectMarket() {
